@@ -1,0 +1,87 @@
+\<!DOCTYPE html>
+
+\<html lang="en"> \<head>     \<meta charset="UTF-8">     \<meta name="viewport" content="width=device-width, initial-scale=1.0">     \<title>Deadline Rescue | Smart Task Manager\</title>     \<link rel="stylesheet" href="style.css"> \</head> \<body>
+
+```
+<div class="container">
+
+    <header>
+        <h1>🎯 Deadline Rescue</h1>
+        <p>Your Smart Student Task Manager</p>
+    </header>
+
+    <section class="stats">
+        <div class="card">
+            <h3>Total Tasks</h3>
+            <h2 id="totalTasks">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>Completed</h3>
+            <h2 id="completedTasks">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>Pending</h3>
+            <h2 id="pendingTasks">0</h2>
+        </div>
+    </section>
+
+    <section class="task-form">
+        <h2>Add New Task</h2>
+
+        <input type="text" id="taskName" placeholder="Enter task name">
+
+        <select id="taskCategory">
+            <option value="Assignment">Assignment</option>
+            <option value="Exam">Exam</option>
+            <option value="Project">Project</option>
+            <option value="Other">Other</option>
+        </select>
+
+        <input type="date" id="taskDate">
+
+        <button onclick="addTask()">Add Task +</button>
+    </section>
+
+    ```html
+<section class="task-section">
+    <h2>📌 My Tasks</h2>
+
+    <div class="progress-area">
+        <h3>Overall Progress</h3>
+        <div class="progress-bar">
+            <div id="progressFill"></div>
+        </div>
+        <p id="progressText">0% Completed</p>
+    </div>
+
+    <input
+        type="text"
+        id="searchTask"
+        placeholder="🔍 Search your tasks..."
+        oninput="displayTasks()"
+    >
+
+    <select id="taskFilter" onchange="displayTasks()">
+        <option value="All">All Tasks</option>
+        <option value="Pending">Pending</option>
+        <option value="Completed">Completed</option>
+        <option value="Overdue">Overdue</option>
+    </select>
+
+    <div id="taskList"></div>
+</section>
+```
+
+    <footer>
+        <p>Built with ❤️ by Kavya | Deadline Rescue</p>
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+```
+
+\</body>
+\</html>
